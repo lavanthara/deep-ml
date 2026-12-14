@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:32:29.429Z",
+  "generated_at": "2026-12-14T18:03:24.843Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-14T15:32:24.247Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:10": {
+      "kind": "problem",
+      "id": "10",
+      "title": "Calculate Covariance Matrix",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/10",
+      "path": "problems/0010-calculate-covariance-matrix",
+      "first_solved_at": "2026-12-14T18:03:24.049Z",
+      "last_pushed_at": "2026-12-14T18:03:24.049Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
