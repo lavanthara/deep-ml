@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:49:05.605Z",
+  "generated_at": "2026-12-15T18:56:03.162Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -217,6 +217,19 @@
       "last_pushed_at": "2026-12-15T18:49:04.857Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:1190": {
+      "kind": "problem",
+      "id": "1190",
+      "title": "Random Rotation Matrix and a Rotation Layer",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1190",
+      "path": "problems/1190-random-rotation-matrix-and-a-rotation-layer",
+      "first_solved_at": "2026-12-15T18:56:02.392Z",
+      "last_pushed_at": "2026-12-15T18:56:02.392Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
