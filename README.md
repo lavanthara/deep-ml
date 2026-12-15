@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**15** solved · 13 problems · 0 labs · 1 math · 1 intuition
+**16** solved · 13 problems · 0 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-15 | [solution](math/0001-derivatives-and-gradients) |
+| [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-15 | [solution](math/0030-ml-workflow-basics) |
 
 ## Intuition
 
