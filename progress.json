@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:07:46.034Z",
+  "generated_at": "2026-12-15T09:39:59.670Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -154,6 +154,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-15T08:07:45.215Z",
       "last_pushed_at": "2026-12-15T08:07:45.215Z"
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-12-15T09:39:57.778Z",
+      "last_pushed_at": "2026-12-15T09:39:57.778Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
