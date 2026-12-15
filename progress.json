@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:56:03.162Z",
+  "generated_at": "2026-12-15T19:05:22.393Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -228,6 +228,19 @@
       "path": "problems/1190-random-rotation-matrix-and-a-rotation-layer",
       "first_solved_at": "2026-12-15T18:56:02.392Z",
       "last_pushed_at": "2026-12-15T18:56:02.392Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:29": {
+      "kind": "problem",
+      "id": "29",
+      "title": "Random Shuffle of Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/29",
+      "path": "problems/0029-random-shuffle-of-dataset",
+      "first_solved_at": "2026-12-15T19:05:21.697Z",
+      "last_pushed_at": "2026-12-15T19:05:21.697Z",
       "language": "python",
       "lines": 9
     }
