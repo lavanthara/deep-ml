@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:41:52.795Z",
+  "generated_at": "2026-12-16T07:59:24.348Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -280,6 +280,19 @@
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-12-16T07:41:52.076Z",
       "last_pushed_at": "2026-12-16T07:41:52.076Z"
+    },
+    "problem:44": {
+      "kind": "problem",
+      "id": "44",
+      "title": "Leaky ReLU Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/44",
+      "path": "problems/0044-leaky-relu-activation-function",
+      "first_solved_at": "2026-12-16T07:59:23.440Z",
+      "last_pushed_at": "2026-12-16T07:59:23.440Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
