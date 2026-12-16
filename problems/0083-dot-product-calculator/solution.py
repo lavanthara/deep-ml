@@ -10,4 +10,12 @@ def calculate_dot_product(vec1, vec2):
         The dot product of the two vectors.
     """
     # Your code here
-    return np.dot(vec1, vec2)
+
+    # Solution 1
+    # return np.dot(vec1, vec2)
+
+    # Solution 2
+    res = 0
+    for i in range(len(vec1)):
+        res += vec1[i] * vec2[i]
+    return res
