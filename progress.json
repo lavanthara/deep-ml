@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:14:56.169Z",
+  "generated_at": "2026-12-19T04:41:12.851Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -430,6 +430,19 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-16T20:14:55.140Z",
       "last_pushed_at": "2026-12-16T20:14:55.140Z"
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-12-19T04:41:11.090Z",
+      "last_pushed_at": "2026-12-19T04:41:11.090Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
