@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:09:17.295Z",
+  "generated_at": "2026-12-21T19:18:04.066Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -636,6 +636,19 @@
       "path": "problems/0075-generate-a-confusion-matrix-for-binary-classification",
       "first_solved_at": "2026-12-21T19:09:14.361Z",
       "last_pushed_at": "2026-12-21T19:09:14.361Z",
+      "language": "python",
+      "lines": 22
+    },
+    "problem:77": {
+      "kind": "problem",
+      "id": "77",
+      "title": "Calculate Performance Metrics for a Classification Model",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/77",
+      "path": "problems/0077-calculate-performance-metrics-for-a-classification-model",
+      "first_solved_at": "2026-12-21T19:18:01.513Z",
+      "last_pushed_at": "2026-12-21T19:18:01.513Z",
       "language": "python",
       "lines": 22
     }
