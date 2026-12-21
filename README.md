@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**48** solved · 35 problems · 1 labs · 6 math · 6 intuition
+**49** solved · 36 problems · 1 labs · 6 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -42,6 +42,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [2D Translation Matrix Implementation](https://www.deep-ml.com/problems/55) | medium | 2026-12-21 | [solution](problems/0055-2d-translation-matrix-implementation) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-15 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Gauss-Seidel Method for Solving Linear Systems](https://www.deep-ml.com/problems/57) | medium | 2026-12-21 | [solution](problems/0057-gauss-seidel-method-for-solving-linear-systems) |
+| [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-21 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-12-21 | [solution](problems/0017-k-means-clustering) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-15 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-12-15 | [solution](problems/0007-matrix-transformation) |
