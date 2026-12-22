@@ -1,0 +1,31 @@
+import numpy as np
+from typing import List, Tuple
+
+def k_fold_cross_validation(n_samples: int, k: int = 5, shuffle: bool = True) -> List[Tuple[List[int], List[int]]]:
+    """
+    Generate train/test index splits for k-fold cross-validation.
+    
+    Args:
+        n_samples: Total number of samples in the dataset
+        k: Number of folds (default 5)
+        shuffle: Whether to shuffle indices before splitting (default True)
+    
+    Returns:
+        List of (train_indices, test_indices) tuples
+    """
+    # Your code here
+    permutation = np.arange(n_samples)
+    if shuffle:
+        np.random.shuffle(permutation)
+    
+    ls = []
+    start, end = 0, 0
+    for i in range(k):
+        fold_size = (n_samples // k) + (1 if i < (n_samples % k) else 0)
+        end += fold_size
+        ls.append(
+            (np.concatenate([permutation[:start], permutation[end:]]), permutation[start:end])
+        )
+        start += fold_size
+    
+    return ls
