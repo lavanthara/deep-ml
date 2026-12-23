@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:16:06.325Z",
+  "generated_at": "2026-12-23T07:20:32.982Z",
   "items": {
     "problem:43": {
       "kind": "problem",
@@ -716,6 +716,19 @@
       "last_pushed_at": "2026-12-23T07:16:04.410Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:84": {
+      "kind": "problem",
+      "id": "84",
+      "title": "Phi Transformation for Polynomial Features",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/84",
+      "path": "problems/0084-phi-transformation-for-polynomial-features",
+      "first_solved_at": "2026-12-23T07:20:32.308Z",
+      "last_pushed_at": "2026-12-23T07:20:32.308Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
